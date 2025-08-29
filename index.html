@@ -1,0 +1,2130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova - The Future of Creation</title>
+    <meta name="description" content="Experience the next evolution of product development. Nova's quantum-powered platform transforms thoughts into reality at unprecedented speed.">
+    <meta name="keywords" content="Nova, quantum computing, AI platform, future tech, innovation">
+    <meta name="author" content="Nova">
+    
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://nova.quantum/">
+    <meta property="og:title" content="Nova - The Future of Creation">
+    <meta property="og:description" content="Experience the next evolution of product development. Quantum-powered platform for the future.">
+    <meta property="og:site_name" content="Nova">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://nova.quantum/">
+    <meta property="twitter:title" content="Nova - The Future of Creation">
+    <meta property="twitter:description" content="Experience the next evolution of product development. Quantum-powered platform for the future.">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+    
+    <!-- Advanced Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Ultra-Smooth Animation Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/TextPlugin.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.19/bundled/lenis.min.js"></script>
+    
+    <style>
+        /* Ultra-Smooth CSS Variables & Design System */
+        :root {
+            /* Quantum Dark Theme (Default) */
+            --bg-primary: radial-gradient(ellipse at top, #0f0f23 0%, #050508 50%, #000000 100%);
+            --bg-secondary: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            --bg-glass: rgba(255, 255, 255, 0.03);
+            --bg-glass-strong: rgba(255, 255, 255, 0.08);
+            --bg-glass-border: rgba(255, 255, 255, 0.1);
+            --text-primary: #ffffff;
+            --text-secondary: #b8c2e8;
+            --text-muted: #6b7394;
+            --accent-primary: #6366f1;
+            --accent-secondary: #8b5cf6;
+            --accent-tertiary: #ec4899;
+            --accent-glow: rgba(99, 102, 241, 0.5);
+            --accent-shadow: 0 0 60px rgba(99, 102, 241, 0.4);
+            
+            /* Ultra-Smooth Gradients */
+            --gradient-quantum: linear-gradient(135deg, #6366f1 0%, #8b5cf6 25%, #ec4899 50%, #f59e0b 75%, #10b981 100%);
+            --gradient-holographic: conic-gradient(from 0deg, #6366f1, #8b5cf6, #ec4899, #f59e0b, #10b981, #06b6d4, #6366f1);
+            --gradient-mesh-1: radial-gradient(circle at 20% 80%, #6366f1 0%, transparent 70%);
+            --gradient-mesh-2: radial-gradient(circle at 80% 20%, #8b5cf6 0%, transparent 70%);
+            --gradient-mesh-3: radial-gradient(circle at 40% 40%, #ec4899 0%, transparent 60%);
+            --gradient-mesh-4: radial-gradient(circle at 60% 70%, #f59e0b 0%, transparent 50%);
+            
+            /* Ultra-Smooth Typography */
+            --font-display: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+            --font-body: 'Inter', system-ui, sans-serif;
+            --font-mono: 'JetBrains Mono', monospace;
+            --font-size-xs: clamp(0.75rem, 1.5vw, 0.875rem);
+            --font-size-sm: clamp(0.875rem, 2vw, 1rem);
+            --font-size-base: clamp(1rem, 2.5vw, 1.125rem);
+            --font-size-lg: clamp(1.125rem, 3vw, 1.25rem);
+            --font-size-xl: clamp(1.25rem, 3.5vw, 1.5rem);
+            --font-size-2xl: clamp(1.5rem, 4vw, 2rem);
+            --font-size-3xl: clamp(2rem, 5vw, 2.5rem);
+            --font-size-4xl: clamp(2.5rem, 6vw, 3.5rem);
+            --font-size-5xl: clamp(3rem, 8vw, 5rem);
+            --font-size-6xl: clamp(3.5rem, 10vw, 6rem);
+            --font-size-7xl: clamp(4rem, 12vw, 8rem);
+            
+            /* Ultra-Smooth Spacing */
+            --space-xs: 0.5rem;
+            --space-sm: 0.75rem;
+            --space-md: 1rem;
+            --space-lg: 1.5rem;
+            --space-xl: 2rem;
+            --space-2xl: 3rem;
+            --space-3xl: 4rem;
+            --space-4xl: 6rem;
+            --space-5xl: 8rem;
+            
+            /* Ultra-Smooth Effects */
+            --radius-sm: 0.5rem;
+            --radius-md: 0.75rem;
+            --radius-lg: 1rem;
+            --radius-xl: 1.5rem;
+            --radius-2xl: 2rem;
+            --radius-organic: 30% 70% 70% 30% / 30% 30% 70% 70%;
+            --blur-glass: blur(24px);
+            --blur-heavy: blur(60px);
+            --blur-extreme: blur(100px);
+            --shadow-quantum: 0 25px 50px -12px rgba(0, 0, 0, 0.8), 0 0 100px rgba(99, 102, 241, 0.3);
+            --shadow-holographic: 0 35px 60px -10px rgba(0, 0, 0, 0.4), 0 0 120px rgba(139, 92, 246, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+            
+            /* Ultra-Smooth Animation Variables */
+            --ease-ultra-smooth: cubic-bezier(0.25, 0.1, 0.25, 1);
+            --ease-butter: cubic-bezier(0.23, 1, 0.320, 1);
+            --ease-silk: cubic-bezier(0.165, 0.84, 0.44, 1);
+            --ease-fluid: cubic-bezier(0.19, 1, 0.22, 1);
+            --ease-organic: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+            --ease-bounce-smooth: cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        
+        /* Ultra-Smooth Theme Variations */
+        [data-theme="cyber"] {
+            --bg-primary: radial-gradient(ellipse at center, #001122 0%, #000811 50%, #000000 100%);
+            --accent-primary: #00ff88;
+            --accent-secondary: #00ccff;
+            --accent-tertiary: #ff0088;
+            --gradient-quantum: linear-gradient(135deg, #00ff88 0%, #00ccff 50%, #ff0088 100%);
+        }
+        
+        [data-theme="aurora"] {
+            --bg-primary: radial-gradient(ellipse at top, #f0f9ff 0%, #e0e7ff 50%, #c7d2fe 100%);
+            --bg-glass: rgba(255, 255, 255, 0.4);
+            --text-primary: #1e293b;
+            --text-secondary: #475569;
+            --accent-primary: #3b82f6;
+            --accent-secondary: #8b5cf6;
+            --gradient-quantum: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 25%, #ec4899 50%, #f59e0b 75%, #10b981 100%);
+        }
+        
+        /* Ultra-Smooth Performance Optimizations */
+        * {
+            box-sizing: border-box;
+        }
+        
+        *,
+        *::before,
+        *::after {
+            margin: 0;
+            padding: 0;
+        }
+        
+        html {
+            scroll-behavior: auto; /* Disabled for Lenis */
+            font-feature-settings: 'kern' 1, 'liga' 1, 'calt' 1, 'ss01' 1;
+            text-rendering: optimizeLegibility;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        
+        body {
+            font-family: var(--font-body);
+            font-size: var(--font-size-base);
+            line-height: 1.7;
+            color: var(--text-primary);
+            background: var(--bg-primary);
+            overflow-x: hidden;
+            min-height: 100vh;
+            position: relative;
+            will-change: transform;
+            transform: translateZ(0); /* Force GPU layer */
+            backface-visibility: hidden;
+        }
+        
+        /* Ultra-Smooth Preloader */
+        .preloader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            background: var(--bg-primary);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            z-index: 10000;
+            will-change: opacity, transform;
+        }
+        
+        .preloader-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: var(--space-xl);
+        }
+        
+        .preloader-logo {
+            font-family: var(--font-display);
+            font-size: var(--font-size-5xl);
+            font-weight: 900;
+            background: var(--gradient-holographic);
+            background-size: 400% 400%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            opacity: 0;
+            transform: scale(0.8);
+            will-change: opacity, transform;
+        }
+        
+        .preloader-progress {
+            width: 300px;
+            height: 2px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 1px;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .preloader-progress-bar {
+            width: 0%;
+            height: 100%;
+            background: var(--gradient-quantum);
+            border-radius: 1px;
+            will-change: width;
+        }
+        
+        .preloader-text {
+            font-family: var(--font-mono);
+            font-size: var(--font-size-sm);
+            color: var(--text-secondary);
+            opacity: 0.7;
+            will-change: opacity;
+        }
+        
+        /* Ultra-Smooth Cursor System */
+        .cursor {
+            position: fixed;
+            width: 20px;
+            height: 20px;
+            background: radial-gradient(circle, var(--accent-primary) 0%, transparent 70%);
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 9999;
+            mix-blend-mode: screen;
+            opacity: 0;
+            transform: translate(-50%, -50%);
+            will-change: transform, opacity;
+        }
+        
+        .cursor-follower {
+            position: fixed;
+            width: 40px;
+            height: 40px;
+            border: 1px solid var(--accent-primary);
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 9998;
+            opacity: 0;
+            transform: translate(-50%, -50%);
+            will-change: transform, opacity;
+        }
+        
+        .cursor-trail {
+            position: fixed;
+            width: 4px;
+            height: 4px;
+            background: var(--accent-primary);
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 9997;
+            opacity: 0;
+            will-change: transform, opacity;
+        }
+        
+        /* Ultra-Smooth Scroll Progress */
+        .scroll-progress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 0%;
+            height: 3px;
+            background: var(--gradient-quantum);
+            z-index: 1000;
+            transform-origin: left;
+            box-shadow: 0 0 20px var(--accent-glow);
+            will-change: width;
+        }
+        
+        .scroll-indicator {
+            position: fixed;
+            right: var(--space-lg);
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: 100;
+            opacity: 0;
+            will-change: opacity;
+        }
+        
+        .scroll-dots {
+            display: flex;
+            flex-direction: column;
+            gap: var(--space-sm);
+        }
+        
+        .scroll-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.3);
+            will-change: transform, background-color;
+        }
+        
+        .scroll-dot.active {
+            background: var(--accent-primary);
+            box-shadow: 0 0 10px var(--accent-glow);
+        }
+        
+        /* Ultra-Smooth Background Canvas */
+        .bg-canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            z-index: -2;
+            overflow: hidden;
+            will-change: transform;
+        }
+        
+        .quantum-field {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: var(--bg-primary);
+        }
+        
+        .particle-system {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+        }
+        
+        .particle {
+            position: absolute;
+            width: 2px;
+            height: 2px;
+            background: var(--accent-primary);
+            border-radius: 50%;
+            opacity: 0.6;
+            will-change: transform, opacity;
+        }
+        
+        .morphing-blob {
+            position: absolute;
+            border-radius: var(--radius-organic);
+            filter: var(--blur-extreme);
+            opacity: 0.4;
+            mix-blend-mode: screen;
+            will-change: transform, border-radius;
+        }
+        
+        .blob-1 {
+            width: 50vw;
+            height: 50vw;
+            max-width: 800px;
+            max-height: 800px;
+            background: var(--gradient-mesh-1);
+            top: -20%;
+            left: -15%;
+        }
+        
+        .blob-2 {
+            width: 60vw;
+            height: 40vw;
+            max-width: 900px;
+            max-height: 600px;
+            background: var(--gradient-mesh-2);
+            top: 30%;
+            right: -20%;
+        }
+        
+        .blob-3 {
+            width: 40vw;
+            height: 40vw;
+            max-width: 600px;
+            max-height: 600px;
+            background: var(--gradient-mesh-3);
+            bottom: -10%;
+            left: 20%;
+        }
+        
+        /* Ultra-Smooth Animations */
+        @keyframes morph-ultra-smooth {
+            0%, 100% {
+                border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+                transform: translate(0, 0) rotate(0deg) scale(1);
+            }
+            16.666% {
+                border-radius: 41% 59% 58% 42% / 45% 45% 55% 55%;
+                transform: translate(15px, -20px) rotate(60deg) scale(1.02);
+            }
+            33.333% {
+                border-radius: 58% 42% 75% 25% / 76% 46% 54% 24%;
+                transform: translate(30px, -40px) rotate(120deg) scale(1.05);
+            }
+            50% {
+                border-radius: 50% 50% 33% 67% / 55% 27% 73% 45%;
+                transform: translate(-25px, 35px) rotate(180deg) scale(0.95);
+            }
+            66.666% {
+                border-radius: 33% 67% 58% 42% / 63% 68% 32% 37%;
+                transform: translate(40px, 15px) rotate(240deg) scale(1.08);
+            }
+            83.333% {
+                border-radius: 42% 58% 47% 53% / 47% 29% 71% 53%;
+                transform: translate(20px, -10px) rotate(300deg) scale(0.98);
+            }
+        }
+        
+        .blob-1 { animation: morph-ultra-smooth 25s var(--ease-ultra-smooth) infinite; }
+        .blob-2 { animation: morph-ultra-smooth 30s var(--ease-butter) infinite reverse; }
+        .blob-3 { animation: morph-ultra-smooth 20s var(--ease-silk) infinite; }
+        
+        @keyframes hologram-ultra-smooth {
+            0%, 100% { background-position: 0% 50%; }
+            25% { background-position: 50% 25%; }
+            50% { background-position: 100% 50%; }
+            75% { background-position: 50% 75%; }
+        }
+        
+        @keyframes quantum-pulse-smooth {
+            0%, 100% { 
+                opacity: 0.4;
+                transform: scale(1);
+            }
+            25% {
+                opacity: 0.6;
+                transform: scale(1.02);
+            }
+            50% { 
+                opacity: 0.8;
+                transform: scale(1.05);
+            }
+            75% {
+                opacity: 0.6;
+                transform: scale(1.02);
+            }
+        }
+        
+        /* Layout Container */
+        .container {
+            max-width: 1600px;
+            margin: 0 auto;
+            padding: 0 var(--space-xl);
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 var(--space-lg);
+            }
+        }
+        
+        /* Ultra-Smooth Header */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            backdrop-filter: var(--blur-glass);
+            background: var(--bg-glass);
+            border-bottom: 1px solid var(--bg-glass-border);
+            padding: var(--space-lg) 0;
+            transform: translateY(-100%);
+            will-change: transform;
+        }
+        
+        .header-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        
+        .logo {
+            font-family: var(--font-display);
+            font-size: var(--font-size-2xl);
+            font-weight: 900;
+            text-decoration: none;
+            background: var(--gradient-holographic);
+            background-size: 400% 400%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            letter-spacing: -0.02em;
+            animation: hologram-ultra-smooth 12s var(--ease-ultra-smooth) infinite;
+        }
+        
+        .nav {
+            display: none;
+            gap: var(--space-2xl);
+        }
+        
+        @media (min-width: 768px) {
+            .nav {
+                display: flex;
+            }
+        }
+        
+        .nav-link {
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-weight: 500;
+            position: relative;
+            padding: var(--space-sm) 0;
+            will-change: color, transform;
+        }
+        
+        .nav-link::before {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--gradient-quantum);
+            will-change: width;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            background: var(--accent-glow);
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+            z-index: -1;
+            will-change: width, height, opacity;
+        }
+        
+        .theme-controls {
+            display: flex;
+            gap: var(--space-sm);
+            align-items: center;
+        }
+        
+        .theme-button {
+            width: 40px;
+            height: 40px;
+            border: 1px solid var(--bg-glass-border);
+            border-radius: var(--radius-lg);
+            background: var(--bg-glass);
+            backdrop-filter: var(--blur-glass);
+            color: var(--text-secondary);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: var(--font-size-sm);
+            will-change: transform, background-color, box-shadow;
+        }
+        
+        /* Ultra-Smooth Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: var(--space-5xl) 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-content {
+            text-align: center;
+            max-width: 1200px;
+            position: relative;
+            z-index: 10;
+        }
+        
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: var(--space-sm);
+            background: var(--bg-glass);
+            backdrop-filter: var(--blur-glass);
+            border: 1px solid var(--bg-glass-border);
+            border-radius: var(--radius-2xl);
+            padding: var(--space-md) var(--space-xl);
+            font-size: var(--font-size-sm);
+            color: var(--text-secondary);
+            font-weight: 600;
+            margin-bottom: var(--space-3xl);
+            opacity: 0;
+            transform: translateY(30px) scale(0.9);
+            box-shadow: var(--shadow-holographic);
+            position: relative;
+            overflow: hidden;
+            will-change: opacity, transform;
+        }
+        
+        .hero-badge::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.1), transparent);
+            will-change: left;
+        }
+        
+        .hero-badge-icon {
+            font-size: 1.2em;
+            animation: quantum-pulse-smooth 4s var(--ease-ultra-smooth) infinite;
+        }
+        
+        .hero-title {
+            font-family: var(--font-display);
+            font-size: var(--font-size-7xl);
+            font-weight: 900;
+            line-height: 0.9;
+            margin-bottom: var(--space-xl);
+            letter-spacing: -0.04em;
+            position: relative;
+        }
+        
+        .hero-title-line {
+            display: block;
+            overflow: hidden;
+        }
+        
+        .hero-title-word {
+            display: inline-block;
+            overflow: hidden;
+            margin-right: 0.2em;
+        }
+        
+        .hero-title-char {
+            display: inline-block;
+            transform: translateY(120%) rotateX(90deg);
+            transform-origin: bottom;
+            will-change: transform, opacity;
+        }
+        
+        .hero-title-gradient {
+            background: var(--gradient-holographic);
+            background-size: 400% 400%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: hologram-ultra-smooth 8s var(--ease-butter) infinite;
+        }
+        
+        .hero-subtitle {
+            font-size: var(--font-size-2xl);
+            color: var(--text-secondary);
+            margin-bottom: var(--space-xl);
+            font-weight: 400;
+            line-height: 1.4;
+            opacity: 0;
+            transform: translateY(40px);
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+            will-change: opacity, transform;
+        }
+        
+        .hero-description {
+            font-size: var(--font-size-lg);
+            color: var(--text-muted);
+            max-width: 700px;
+            margin: 0 auto var(--space-3xl);
+            line-height: 1.7;
+            opacity: 0;
+            transform: translateY(40px);
+            will-change: opacity, transform;
+        }
+        
+        .cta-section {
+            display: flex;
+            gap: var(--space-xl);
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: var(--space-4xl);
+        }
+        
+        .cta-primary {
+            position: relative;
+            display: inline-flex;
+            align-items: center;
+            gap: var(--space-md);
+            background: var(--accent-primary);
+            color: white;
+            padding: var(--space-xl) var(--space-3xl);
+            border: none;
+            border-radius: var(--radius-xl);
+            font-family: var(--font-display);
+            font-size: var(--font-size-lg);
+            font-weight: 700;
+            text-decoration: none;
+            cursor: pointer;
+            box-shadow: var(--shadow-quantum);
+            overflow: hidden;
+            opacity: 0;
+            transform: translateY(40px) scale(0.9);
+            will-change: transform, box-shadow, background-color;
+        }
+        
+        .cta-primary::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: var(--gradient-holographic);
+            opacity: 0;
+            z-index: -1;
+            will-change: opacity;
+        }
+        
+        .cta-primary::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            background: rgba(255, 255, 255, 0.3);
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 1;
+            will-change: width, height, opacity;
+        }
+        
+        .cta-arrow {
+            font-size: 1.2em;
+            will-change: transform;
+        }
+        
+        .cta-secondary {
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: var(--space-sm);
+            padding: var(--space-lg) var(--space-xl);
+            border: 1px solid var(--bg-glass-border);
+            border-radius: var(--radius-lg);
+            background: var(--bg-glass);
+            backdrop-filter: var(--blur-glass);
+            opacity: 0;
+            transform: translateY(40px);
+            will-change: opacity, transform, background-color, box-shadow;
+        }
+        
+        /* Ultra-Smooth Trust Section */
+        .trust-section {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: var(--space-2xl);
+            margin-top: var(--space-4xl);
+            max-width: 1000px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .trust-metric {
+            text-align: center;
+            padding: var(--space-xl);
+            background: var(--bg-glass);
+            backdrop-filter: var(--blur-glass);
+            border: 1px solid var(--bg-glass-border);
+            border-radius: var(--radius-xl);
+            opacity: 0;
+            transform: translateY(50px) rotateX(15deg);
+            box-shadow: var(--shadow-holographic);
+            will-change: transform, box-shadow, background-color;
+        }
+        
+        .trust-number {
+            display: block;
+            font-family: var(--font-display);
+            font-size: var(--font-size-3xl);
+            font-weight: 900;
+            background: var(--gradient-holographic);
+            background-size: 400% 400%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: var(--space-sm);
+            animation: hologram-ultra-smooth 10s var(--ease-silk) infinite;
+        }
+        
+        .trust-label {
+            font-size: var(--font-size-sm);
+            color: var(--text-muted);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+        
+        .trust-icon {
+            font-size: var(--font-size-xl);
+            margin-bottom: var(--space-sm);
+            opacity: 0.7;
+        }
+        
+        /* Ultra-Smooth Features Section */
+        .features {
+            padding: var(--space-5xl) 0;
+            position: relative;
+        }
+        
+        .section-header {
+            text-align: center;
+            margin-bottom: var(--space-4xl);
+        }
+        
+        .section-title {
+            font-family: var(--font-display);
+            font-size: var(--font-size-5xl);
+            font-weight: 900;
+            margin-bottom: var(--space-lg);
+            background: var(--gradient-holographic);
+            background-size: 400% 400%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            opacity: 0;
+            transform: translateY(40px);
+            animation: hologram-ultra-smooth 12s var(--ease-fluid) infinite;
+        }
+        
+        .section-subtitle {
+            font-size: var(--font-size-xl);
+            color: var(--text-secondary);
+            max-width: 800px;
+            margin: 0 auto;
+            line-height: 1.6;
+            opacity: 0;
+            transform: translateY(40px);
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: var(--space-3xl);
+            margin-top: var(--space-4xl);
+        }
+        
+        .feature-card {
+            background: var(--bg-glass);
+            backdrop-filter: var(--blur-glass);
+            border: 1px solid var(--bg-glass-border);
+            border-radius: var(--radius-2xl);
+            padding: var(--space-3xl);
+            position: relative;
+            overflow: hidden;
+            opacity: 0;
+            transform: translateY(80px) rotateX(15deg);
+            box-shadow: var(--shadow-holographic);
+            will-change: transform, box-shadow, background-color;
+        }
+        
+        .feature-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: var(--gradient-holographic);
+            opacity: 0;
+            border-radius: inherit;
+            will-change: opacity;
+        }
+        
+        .feature-icon {
+            width: 80px;
+            height: 80px;
+            background: var(--gradient-holographic);
+            background-size: 400% 400%;
+            border-radius: var(--radius-xl);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: var(--font-size-2xl);
+            margin-bottom: var(--space-xl);
+            animation: hologram-ultra-smooth 15s var(--ease-butter) infinite;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .feature-title {
+            font-family: var(--font-display);
+            font-size: var(--font-size-2xl);
+            font-weight: 700;
+            margin-bottom: var(--space-lg);
+            color: var(--text-primary);
+            position: relative;
+            z-index: 2;
+        }
+        
+        .feature-description {
+            color: var(--text-secondary);
+            line-height: 1.7;
+            font-size: var(--font-size-lg);
+            position: relative;
+            z-index: 2;
+        }
+        
+        /* Ultra-Smooth Footer */
+        .footer {
+            padding: var(--space-4xl) 0;
+            border-top: 1px solid var(--bg-glass-border);
+            background: var(--bg-glass);
+            backdrop-filter: var(--blur-glass);
+            text-align: center;
+        }
+        
+        .footer-content {
+            color: var(--text-muted);
+            font-size: var(--font-size-sm);
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: var(--font-size-5xl);
+            }
+            
+            .hero-subtitle {
+                font-size: var(--font-size-xl);
+            }
+            
+            .cta-section {
+                flex-direction: column;
+                gap: var(--space-lg);
+            }
+            
+            .trust-section {
+                grid-template-columns: repeat(2, 1fr);
+                gap: var(--space-lg);
+            }
+            
+            .feature-card {
+                padding: var(--space-2xl);
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .hero-title {
+                font-size: var(--font-size-4xl);
+            }
+            
+            .trust-section {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        /* Ultra-Smooth Reduced Motion Support */
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+            
+            .cursor,
+            .cursor-follower,
+            .cursor-trail,
+            .particle-system,
+            .morphing-blob {
+                display: none !important;
+            }
+            
+            .hero-title-char {
+                transform: none !important;
+            }
+        }
+        
+        /* Ultra-Smooth Performance Optimizations */
+        .performance-layer {
+            will-change: transform;
+            transform: translateZ(0);
+            backface-visibility: hidden;
+        }
+        
+        /* Ultra-Smooth Focus Styles */
+        :focus-visible {
+            outline: 3px solid var(--accent-primary);
+            outline-offset: 3px;
+            border-radius: var(--radius-sm);
+        }
+        
+        /* Print Styles */
+        @media print {
+            .bg-canvas,
+            .cursor,
+            .cursor-follower,
+            .cursor-trail,
+            .preloader,
+            .particle-system {
+                display: none !important;
+            }
+            
+            .hero-title,
+            .logo {
+                -webkit-text-fill-color: initial !important;
+                background: none !important;
+                color: #000 !important;
+            }
+            
+            .cta-primary {
+                background: #000 !important;
+                color: #fff !important;
+                box-shadow: none !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <a href="#main" class="skip-link">Skip to main content</a>
+    
+    <!-- Ultra-Smooth Preloader -->
+    <div class="preloader">
+        <div class="preloader-content">
+            <div class="preloader-logo">Nova</div>
+            <div class="preloader-progress">
+                <div class="preloader-progress-bar"></div>
+            </div>
+            <div class="preloader-text">Initializing Ultra-Smooth Experience...</div>
+        </div>
+    </div>
+    
+    <!-- Ultra-Smooth Cursor System -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+    
+    <!-- Scroll Progress -->
+    <div class="scroll-progress"></div>
+    
+    <!-- Scroll Indicator -->
+    <div class="scroll-indicator">
+        <div class="scroll-dots">
+            <div class="scroll-dot active" data-section="hero"></div>
+            <div class="scroll-dot" data-section="features"></div>
+            <div class="scroll-dot" data-section="footer"></div>
+        </div>
+    </div>
+    
+    <!-- Ultra-Smooth Background Canvas -->
+    <div class="bg-canvas" aria-hidden="true">
+        <div class="quantum-field"></div>
+        <div class="particle-system"></div>
+        <div class="morphing-blob blob-1"></div>
+        <div class="morphing-blob blob-2"></div>
+        <div class="morphing-blob blob-3"></div>
+    </div>
+    
+    <!-- Ultra-Smooth Header -->
+    <header class="header" role="banner">
+        <div class="container">
+            <div class="header-content">
+                <a href="#" class="logo" aria-label="Nova Home">Nova</a>
+                <nav class="nav" role="navigation" aria-label="Main navigation">
+                    <a href="#features" class="nav-link">Features</a>
+                    <a href="#quantum" class="nav-link">Quantum</a>
+                    <a href="#docs" class="nav-link">Docs</a>
+                </nav>
+                <div class="theme-controls">
+                    <button class="theme-button" data-theme="quantum" aria-label="Quantum Theme">🌌</button>
+                    <button class="theme-button" data-theme="cyber" aria-label="Cyber Theme">🔮</button>
+                    <button class="theme-button" data-theme="aurora" aria-label="Aurora Theme">🌅</button>
+                </div>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Ultra-Smooth Hero Section -->
+    <main id="main" class="hero" role="main">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge" role="img" aria-label="Quantum-powered technology">
+                    <span class="hero-badge-icon">⚡</span>
+                    <span>Ultra-Smooth Quantum Engine</span>
+                </div>
+                
+                <h1 class="hero-title">
+                    <span class="hero-title-line">
+                        <span class="hero-title-word hero-title-gradient">The</span>
+                        <span class="hero-title-word hero-title-gradient">Future</span>
+                        <span class="hero-title-word hero-title-gradient">of</span>
+                    </span>
+                    <span class="hero-title-line">
+                        <span class="hero-title-word hero-title-gradient">Creation</span>
+                    </span>
+                </h1>
+                
+                <p class="hero-subtitle">
+                    Experience silk-smooth quantum creation where every interaction flows like liquid light
+                </p>
+                
+                <p class="hero-description">
+                    Nova's ultra-smooth quantum engine delivers butter-like interactions at 120fps, 
+                    creating the most fluid creation experience ever built.
+                </p>
+                
+                <div class="cta-section">
+                    <button class="cta-primary" role="button">
+                        <span>Experience Ultra-Smooth</span>
+                        <span class="cta-arrow">→</span>
+                    </button>
+                    <a href="#quantum-demo" class="cta-secondary">
+                        <span>Feel the Smoothness</span>
+                        <span>▶</span>
+                    </a>
+                </div>
+                
+                <div class="trust-section" role="list" aria-label="Smoothness metrics">
+                    <div class="trust-metric" role="listitem">
+                        <div class="trust-icon">🚀</div>
+                        <span class="trust-number">120fps</span>
+                        <span class="trust-label">Silk Smooth</span>
+                    </div>
+                    <div class="trust-metric" role="listitem">
+                        <div class="trust-icon">⚡</div>
+                        <span class="trust-number">0.001ms</span>
+                        <span class="trust-label">Response Time</span>
+                    </div>
+                    <div class="trust-metric" role="listitem">
+                        <div class="trust-icon">🌊</div>
+                        <span class="trust-number">Fluid</span>
+                        <span class="trust-label">Like Water</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <!-- Ultra-Smooth Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Butter-Smooth Capabilities</h2>
+                <p class="section-subtitle">
+                    Every interaction optimized for silk-like smoothness with advanced 
+                    interpolation and quantum-enhanced fluid dynamics.
+                </p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🌊</div>
+                    <h3 class="feature-title">Fluid Animations</h3>
+                    <p class="feature-description">
+                        Ultra-smooth animations that flow like liquid silk, powered by 
+                        advanced easing curves and 120fps optimization for premium feel.
+                    </p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3 class="feature-title">Instant Response</h3>
+                    <p class="feature-description">
+                        Zero-latency interactions with predictive loading and quantum 
+                        pre-computation for responses faster than human perception.
+                    </p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🧈</div>
+                    <h3 class="feature-title">Butter-Like Scrolling</h3>
+                    <p class="feature-description">
+                        Revolutionary smooth scrolling with momentum physics and 
+                        interpolated frames for the smoothest web experience ever.
+                    </p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">✨</div>
+                    <h3 class="feature-title">Silk Transitions</h3>
+                    <p class="feature-description">
+                        Seamless state changes with micro-animations and fluid morphing 
+                        that make every transition feel natural and delightful.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Ultra-Smooth Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <p>© 2025 Nova Ultra-Smooth Labs. Redefining fluid experiences, one frame at a time.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script>
+        // Ultra-Smooth JavaScript Engine
+        class NovaUltraSmoothEngine {
+            constructor() {
+                this.init();
+                this.setupUltraSmoothAnimations();
+                this.createAdvancedParticleSystem();
+                this.setupFluidCursor();
+                this.initializeQuantumSmoothness();
+            }
+            
+            init() {
+                // Ultra-Smooth GSAP Configuration
+                gsap.registerPlugin(ScrollTrigger, TextPlugin);
+                gsap.config({ 
+                    nullTargetWarn: false,
+                    trialWarn: false,
+                    force3D: true,
+                    autoSleep: 60
+                });
+                
+                // Ultra-Smooth Lenis Configuration
+                this.lenis = new Lenis({
+                    duration: 2.5, // Increased for ultra-smoothness
+                    easing: (t) => {
+                        // Custom ultra-smooth easing
+                        return t === 1 ? 1 : 1 - Math.pow(2, -15 * t);
+                    },
+                    direction: 'vertical',
+                    gestureDirection: 'vertical',
+                    smooth: true,
+                    mouseMultiplier: 0.8, // Reduced for smoother feel
+                    smoothTouch: true,
+                    touchMultiplier: 1.5,
+                    infinite: false,
+                    syncTouch: true,
+                    syncTouchLerp: 0.1, // Ultra-smooth touch
+                    touchInertiaMultiplier: 35,
+                    lerp: 0.08 // Ultra-smooth lerp
+                });
+                
+                // Ultra-Smooth RAF Loop
+                this.isRunning = true;
+                this.lastTime = 0;
+                this.targetFPS = 120;
+                this.frameInterval = 1000 / this.targetFPS;
+                
+                const ultraSmoothRaf = (currentTime) => {
+                    if (!this.isRunning) return;
+                    
+                    const deltaTime = currentTime - this.lastTime;
+                    
+                    if (deltaTime >= this.frameInterval) {
+                        this.lenis.raf(currentTime);
+                        this.updateCursorTrails();
+                        this.updateParticles();
+                        this.lastTime = currentTime - (deltaTime % this.frameInterval);
+                    }
+                    
+                    requestAnimationFrame(ultraSmoothRaf);
+                };
+                requestAnimationFrame(ultraSmoothRaf);
+                
+                // Performance Variables
+                this.isReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+                this.devicePixelRatio = Math.min(window.devicePixelRatio || 1, 2);
+                this.isHighPerformanceDevice = navigator.hardwareConcurrency >= 8;
+                this.supportsHighRefreshRate = screen.refreshRate >= 90;
+                
+                // Theme System
+                this.currentTheme = 0;
+                this.themes = ['quantum', 'cyber', 'aurora'];
+                this.setupUltraSmoothThemeSystem();
+                
+                // Start Ultra-Smooth Systems
+                this.startUltraSmoothPreloader();
+            }
+            
+            createAdvancedParticleSystem() {
+                if (this.isReducedMotion) return;
+                
+                const particleContainer = document.querySelector('.particle-system');
+                const particleCount = this.isHighPerformanceDevice ? 100 : 50;
+                this.particles = [];
+                
+                for (let i = 0; i < particleCount; i++) {
+                    const particle = document.createElement('div');
+                    particle.className = 'particle';
+                    
+                    const startX = Math.random() * window.innerWidth;
+                    const startY = Math.random() * window.innerHeight;
+                    
+                    particle.style.left = startX + 'px';
+                    particle.style.top = startY + 'px';
+                    
+                    particleContainer.appendChild(particle);
+                    
+                    const particleData = {
+                        element: particle,
+                        x: startX,
+                        y: startY,
+                        vx: (Math.random() - 0.5) * 0.5,
+                        vy: (Math.random() - 0.5) * 0.5,
+                        opacity: Math.random() * 0.8 + 0.2,
+                        size: Math.random() * 3 + 1
+                    };
+                    
+                    this.particles.push(particleData);
+                    
+                    // Ultra-smooth particle animation
+                    gsap.to(particle, {
+                        x: () => (Math.random() - 0.5) * window.innerWidth * 2,
+                        y: () => (Math.random() - 0.5) * window.innerHeight * 2,
+                        opacity: () => Math.random() * 0.8 + 0.2,
+                        duration: () => Math.random() * 30 + 20,
+                        ease: "sine.inOut",
+                        repeat: -1,
+                        yoyo: true,
+                        delay: Math.random() * 10
+                    });
+                }
+            }
+            
+            updateParticles() {
+                if (!this.particles) return;
+                
+                this.particles.forEach(particle => {
+                    // Ultra-smooth particle physics
+                    particle.x += particle.vx;
+                    particle.y += particle.vy;
+                    
+                    // Smooth boundary bounce
+                    if (particle.x < 0 || particle.x > window.innerWidth) {
+                        particle.vx *= -0.8;
+                    }
+                    if (particle.y < 0 || particle.y > window.innerHeight) {
+                        particle.vy *= -0.8;
+                    }
+                    
+                    // Apply smooth position updates
+                    gsap.set(particle.element, {
+                        x: particle.x,
+                        y: particle.y,
+                        force3D: true
+                    });
+                });
+            }
+            
+            setupFluidCursor() {
+                if (this.isReducedMotion || 'ontouchstart' in window) return;
+                
+                const cursor = document.querySelector('.cursor');
+                const follower = document.querySelector('.cursor-follower');
+                
+                let mouseX = 0, mouseY = 0;
+                let cursorX = 0, cursorY = 0;
+                let followerX = 0, followerY = 0;
+                
+                // Ultra-smooth cursor trail system
+                this.trailElements = [];
+                for (let i = 0; i < 20; i++) {
+                    const trail = document.createElement('div');
+                    trail.className = 'cursor-trail';
+                    document.body.appendChild(trail);
+                    this.trailElements.push({
+                        element: trail,
+                        x: 0,
+                        y: 0,
+                        opacity: 1 - i * 0.05
+                    });
+                }
+                
+                document.addEventListener('mousemove', (e) => {
+                    mouseX = e.clientX;
+                    mouseY = e.clientY;
+                    
+                    gsap.to(cursor, { 
+                        duration: 0.05, // Ultra-smooth response
+                        opacity: 1, 
+                        x: mouseX, 
+                        y: mouseY,
+                        ease: "sine.out"
+                    });
+                    
+                    gsap.to(follower, { 
+                        duration: 0.15, // Slightly delayed for smoothness
+                        opacity: 0.6, 
+                        x: mouseX, 
+                        y: mouseY,
+                        ease: "sine.out"
+                    });
+                });
+                
+                document.addEventListener('mouseleave', () => {
+                    gsap.to([cursor, follower, ...this.trailElements.map(t => t.element)], { 
+                        duration: 0.5, 
+                        opacity: 0,
+                        ease: "sine.out"
+                    });
+                });
+            }
+            
+            updateCursorTrails() {
+                if (!this.trailElements) return;
+                
+                // Ultra-smooth trail following
+                this.trailElements.forEach((trail, index) => {
+                    const delay = index * 0.02;
+                    
+                    gsap.to(trail.element, {
+                        duration: 0.1 + delay,
+                        x: mouseX,
+                        y: mouseY,
+                        opacity: trail.opacity,
+                        scale: 1 - index * 0.05,
+                        ease: "sine.out",
+                        force3D: true
+                    });
+                });
+            }
+            
+            startUltraSmoothPreloader() {
+                performance.mark('preloader-start');
+                
+                const tl = gsap.timeline();
+                const progressBar = document.querySelector('.preloader-progress-bar');
+                const preloaderText = document.querySelector('.preloader-text');
+                const texts = [
+                    'Initializing Ultra-Smooth Engine...',
+                    'Calibrating 120fps Animations...',
+                    'Loading Quantum Smoothness...',
+                    'Optimizing Silk Transitions...',
+                    'Preparing Butter Experience...'
+                ];
+                
+                tl.to('.preloader-logo', {
+                    duration: 2,
+                    opacity: 1,
+                    scale: 1,
+                    ease: "elastic.out(1, 0.3)"
+                })
+                .to(progressBar, {
+                    duration: 4, // Longer for ultra-smooth feel
+                    width: '100%',
+                    ease: "sine.inOut", // Ultra-smooth easing
+                    onUpdate: function() {
+                        const progress = Math.floor(this.progress() * 100);
+                        const textIndex = Math.floor(progress / 20);
+                        if (texts[textIndex]) {
+                            preloaderText.textContent = texts[textIndex];
+                        }
+                    }
+                }, "-=1")
+                .to('.preloader-logo', {
+                    duration: 1.2,
+                    scale: 0.8,
+                    opacity: 0,
+                    ease: "sine.inOut"
+                })
+                .to('.preloader', {
+                    duration: 1.8, // Extended for smoothness
+                    opacity: 0,
+                    pointerEvents: 'none',
+                    ease: "sine.inOut",
+                    onComplete: () => {
+                        performance.mark('preloader-end');
+                        performance.measure('preloader-duration', 'preloader-start', 'preloader-end');
+                        this.startUltraSmoothMainAnimations();
+                    }
+                });
+            }
+            
+            startUltraSmoothMainAnimations() {
+                if (this.isReducedMotion) {
+                    this.setupReducedMotion();
+                    return;
+                }
+                
+                this.animateUltraSmoothHeader();
+                this.animateUltraSmoothHeroTitle();
+                this.animateUltraSmoothHeroContent();
+                this.setupUltraSmoothScrollAnimations();
+                this.setupUltraSmoothScrollProgress();
+                this.setupUltraSmoothScrollIndicator();
+            }
+            
+            animateUltraSmoothHeader() {
+                gsap.fromTo('.header', 
+                    { y: '-100%' },
+                    { 
+                        duration: 1.8, // Extended for ultra-smoothness
+                        y: '0%', 
+                        ease: "elastic.out(1, 0.3)",
+                        delay: 0.8
+                    }
+                );
+            }
+            
+            animateUltraSmoothHeroTitle() {
+                // Ultra-smooth text splitting
+                const titleLines = document.querySelectorAll('.hero-title-line');
+                
+                titleLines.forEach((line, lineIndex) => {
+                    const words = line.querySelectorAll('.hero-title-word');
+                    
+                    words.forEach(word => {
+                        const chars = word.textContent.split('');
+                        word.innerHTML = '';
+                        
+                        chars.forEach(char => {
+                            const span = document.createElement('span');
+                            span.textContent = char === ' ' ? '\u00A0' : char;
+                            span.className = 'hero-title-char';
+                            word.appendChild(span);
+                        });
+                    });
+                });
+                
+                const allChars = document.querySelectorAll('.hero-title-char');
+                
+                gsap.fromTo(allChars,
+                    { 
+                        y: '150%', 
+                        rotateX: 90,
+                        opacity: 0
+                    },
+                    {
+                        duration: 1.8, // Extended duration
+                        y: '0%',
+                        rotateX: 0,
+                        opacity: 1,
+                        stagger: {
+                            amount: 2.5, // Slower stagger for smoothness
+                            from: "start",
+                            ease: "sine.out"
+                        },
+                        ease: "elastic.out(1, 0.3)",
+                        delay: 1.2
+                    }
+                );
+            }
+            
+            animateUltraSmoothHeroContent() {
+                const tl = gsap.timeline({ delay: 2 });
+                
+                tl.fromTo('.hero-badge', 
+                    { opacity: 0, y: 50, scale: 0.8 },
+                    { 
+                        duration: 1.8, 
+                        opacity: 1, 
+                        y: 0, 
+                        scale: 1, 
+                        ease: "elastic.out(1, 0.3)" 
+                    }
+                )
+                .fromTo('.hero-subtitle', 
+                    { opacity: 0, y: 60 },
+                    { 
+                        duration: 1.5, 
+                        opacity: 1, 
+                        y: 0, 
+                        ease: "sine.out" 
+                    }, "-=1.2"
+                )
+                .fromTo('.hero-description', 
+                    { opacity: 0, y: 60 },
+                    { 
+                        duration: 1.5, 
+                        opacity: 1, 
+                        y: 0, 
+                        ease: "sine.out" 
+                    }, "-=1"
+                )
+                .fromTo('.cta-primary', 
+                    { opacity: 0, y: 60, scale: 0.8 },
+                    { 
+                        duration: 1.8, 
+                        opacity: 1, 
+                        y: 0, 
+                        scale: 1, 
+                        ease: "elastic.out(1, 0.3)" 
+                    }, "-=0.8"
+                )
+                .fromTo('.cta-secondary', 
+                    { opacity: 0, y: 60 },
+                    { 
+                        duration: 1.2, 
+                        opacity: 1, 
+                        y: 0, 
+                        ease: "sine.out" 
+                    }, "-=1.2"
+                )
+                .fromTo('.trust-metric', 
+                    { opacity: 0, y: 80, rotateX: 20 },
+                    { 
+                        duration: 1.5, 
+                        opacity: 1, 
+                        y: 0, 
+                        rotateX: 0, 
+                        stagger: 0.3, 
+                        ease: "sine.out" 
+                    }, "-=0.8"
+                );
+            }
+            
+            setupUltraSmoothScrollAnimations() {
+                // Ultra-smooth features section
+                gsap.fromTo('.section-title', 
+                    { opacity: 0, y: 80 },
+                    {
+                        duration: 1.8,
+                        opacity: 1,
+                        y: 0,
+                        ease: "sine.out",
+                        scrollTrigger: {
+                            trigger: '.features',
+                            start: "top 85%",
+                            toggleActions: "play none none reverse"
+                        }
+                    }
+                );
+                
+                gsap.fromTo('.section-subtitle', 
+                    { opacity: 0, y: 60 },
+                    {
+                        duration: 1.5,
+                        opacity: 1,
+                        y: 0,
+                        ease: "sine.out",
+                        scrollTrigger: {
+                            trigger: '.features',
+                            start: "top 75%",
+                            toggleActions: "play none none reverse"
+                        }
+                    }
+                );
+                
+                gsap.fromTo('.feature-card', 
+                    { opacity: 0, y: 120, rotateX: 20 },
+                    {
+                        duration: 1.8,
+                        opacity: 1,
+                        y: 0,
+                        rotateX: 0,
+                        stagger: 0.4, // Slower stagger
+                        ease: "sine.out",
+                        scrollTrigger: {
+                            trigger: '.features-grid',
+                            start: "top 85%",
+                            toggleActions: "play none none reverse"
+                        }
+                    }
+                );
+                
+                // Ultra-smooth parallax
+                gsap.to('.bg-canvas', {
+                    yPercent: -30,
+                    ease: "none",
+                    scrollTrigger: {
+                        trigger: document.body,
+                        start: "top top",
+                        end: "bottom bottom",
+                        scrub: 1.5 // Smoother scrub
+                    }
+                });
+            }
+            
+            setupUltraSmoothScrollProgress() {
+                gsap.to('.scroll-progress', {
+                    width: '100%',
+                    ease: "none",
+                    scrollTrigger: {
+                        trigger: document.body,
+                        start: "top top",
+                        end: "bottom bottom",
+                        scrub: 1.2 // Ultra-smooth scrub
+                    }
+                });
+            }
+            
+            setupUltraSmoothScrollIndicator() {
+                const indicator = document.querySelector('.scroll-indicator');
+                const dots = document.querySelectorAll('.scroll-dot');
+                
+                ScrollTrigger.create({
+                    trigger: document.body,
+                    start: "top center",
+                    end: "bottom center",
+                    onUpdate: () => {
+                        gsap.to(indicator, { 
+                            opacity: 1, 
+                            duration: 0.8,
+                            ease: "sine.out" 
+                        });
+                    },
+                    onLeave: () => {
+                        gsap.to(indicator, { 
+                            opacity: 0, 
+                            duration: 0.8,
+                            ease: "sine.out" 
+                        });
+                    }
+                });
+                
+                // Ultra-smooth section indicators
+                const sections = ['.hero', '.features', '.footer'];
+                sections.forEach((section, index) => {
+                    ScrollTrigger.create({
+                        trigger: section,
+                        start: "top center",
+                        end: "bottom center",
+                        onEnter: () => {
+                            dots.forEach(dot => dot.classList.remove('active'));
+                            dots[index]?.classList.add('active');
+                            
+                            gsap.to(dots[index], {
+                                scale: 1.2,
+                                duration: 0.5,
+                                ease: "sine.out",
+                                yoyo: true,
+                                repeat: 1
+                            });
+                        },
+                        onEnterBack: () => {
+                            dots.forEach(dot => dot.classList.remove('active'));
+                            dots[index]?.classList.add('active');
+                            
+                            gsap.to(dots[index], {
+                                scale: 1.2,
+                                duration: 0.5,
+                                ease: "sine.out",
+                                yoyo: true,
+                                repeat: 1
+                            });
+                        }
+                    });
+                });
+            }
+            
+            setupUltraSmoothThemeSystem() {
+                const themeButtons = document.querySelectorAll('.theme-button');
+                
+                themeButtons.forEach((button, index) => {
+                    button.addEventListener('click', () => {
+                        const theme = button.dataset.theme;
+                        
+                        // Ultra-smooth theme transition
+                        gsap.to('body', {
+                            duration: 1.2,
+                            ease: "sine.inOut",
+                            onComplete: () => {
+                                // Remove all theme classes
+                                document.documentElement.removeAttribute('data-theme');
+                                
+                                // Add new theme
+                                if (theme !== 'quantum') {
+                                    document.documentElement.setAttribute('data-theme', theme);
+                                }
+                            }
+                        });
+                        
+                        // Ultra-smooth button feedback
+                        gsap.to(button, {
+                            duration: 0.3,
+                            scale: 0.8,
+                            ease: "sine.out",
+                            yoyo: true,
+                            repeat: 1
+                        });
+                        
+                        // Smooth glow effect
+                        gsap.to(button, {
+                            duration: 1,
+                            boxShadow: "0 0 30px var(--accent-glow)",
+                            ease: "sine.out",
+                            yoyo: true,
+                            repeat: 1
+                        });
+                    });
+                });
+            }
+            
+            setupUltraSmoothAnimations() {
+                if (this.isReducedMotion) return;
+                
+                this.setupUltraSmoothHoverEffects();
+                this.setupUltraSmoothMagneticEffects();
+                this.setupUltraSmoothRippleEffects();
+            }
+            
+            setupUltraSmoothHoverEffects() {
+                const cards = document.querySelectorAll('.feature-card');
+                
+                cards.forEach(card => {
+                    const handleMouseEnter = () => {
+                        gsap.to(card, {
+                            duration: 0.8, // Extended for ultra-smoothness
+                            scale: 1.03,
+                            rotateY: 8,
+                            rotateX: 8,
+                            z: 100,
+                            ease: "sine.out"
+                        });
+                        
+                        gsap.to(card.querySelector('::before'), {
+                            duration: 0.8,
+                            opacity: 0.05,
+                            ease: "sine.out"
+                        });
+                    };
+                    
+                    const handleMouseLeave = () => {
+                        gsap.to(card, {
+                            duration: 0.8,
+                            scale: 1,
+                            rotateY: 0,
+                            rotateX: 0,
+                            z: 0,
+                            ease: "sine.out"
+                        });
+                        
+                        gsap.to(card.querySelector('::before'), {
+                            duration: 0.8,
+                            opacity: 0,
+                            ease: "sine.out"
+                        });
+                    };
+                    
+                    const handleMouseMove = (e) => {
+                        const rect = card.getBoundingClientRect();
+                        const x = e.clientX - rect.left - rect.width / 2;
+                        const y = e.clientY - rect.top - rect.height / 2;
+                        
+                        gsap.to(card, {
+                            duration: 0.5, // Smooth movement
+                            rotateY: x / rect.width * 20,
+                            rotateX: -y / rect.height * 20,
+                            ease: "sine.out"
+                        });
+                    };
+                    
+                    card.addEventListener('mouseenter', handleMouseEnter);
+                    card.addEventListener('mouseleave', handleMouseLeave);
+                    card.addEventListener('mousemove', handleMouseMove);
+                });
+            }
+            
+            setupUltraSmoothMagneticEffects() {
+                const magneticElements = document.querySelectorAll('.cta-primary, .theme-button');
+                
+                magneticElements.forEach(element => {
+                    element.addEventListener('mousemove', (e) => {
+                        const rect = element.getBoundingClientRect();
+                        const x = e.clientX - rect.left - rect.width / 2;
+                        const y = e.clientY - rect.top - rect.height / 2;
+                        
+                        gsap.to(element, {
+                            duration: 0.5, // Ultra-smooth magnetic pull
+                            x: x * 0.15,
+                            y: y * 0.15,
+                            ease: "sine.out"
+                        });
+                        
+                        // Add subtle glow
+                        gsap.to(element, {
+                            duration: 0.3,
+                            boxShadow: "0 0 20px var(--accent-glow)",
+                            ease: "sine.out"
+                        });
+                    });
+                    
+                    element.addEventListener('mouseleave', () => {
+                        gsap.to(element, {
+                            duration: 1, // Extended return animation
+                            x: 0,
+                            y: 0,
+                            boxShadow: "var(--shadow-quantum)",
+                            ease: "elastic.out(1, 0.3)"
+                        });
+                    });
+                });
+            }
+            
+            setupUltraSmoothRippleEffects() {
+                const ctaButton = document.querySelector('.cta-primary');
+                
+                ctaButton.addEventListener('click', (e) => {
+                    const rect = ctaButton.getBoundingClientRect();
+                    const ripple = document.createElement('span');
+                    const size = Math.max(rect.width, rect.height) * 1.5;
+                    const x = e.clientX - rect.left - size / 2;
+                    const y = e.clientY - rect.top - size / 2;
+                    
+                    ripple.style.width = ripple.style.height = size + 'px';
+                    ripple.style.left = x + 'px';
+                    ripple.style.top = y + 'px';
+                    ripple.style.position = 'absolute';
+                    ripple.style.borderRadius = '50%';
+                    ripple.style.background = 'rgba(255,255,255,0.4)';
+                    ripple.style.pointerEvents = 'none';
+                    ripple.style.transform = 'scale(0)';
+                    
+                    ctaButton.appendChild(ripple);
+                    
+                    gsap.to(ripple, {
+                        duration: 1.2, // Extended ripple duration
+                        scale: 2,
+                        opacity: 0,
+                        ease: "sine.out",
+                        onComplete: () => ripple.remove()
+                    });
+                    
+                    // Ultra-smooth button press animation
+                    gsap.to(ctaButton, {
+                        duration: 0.1,
+                        scale: 0.95,
+                        ease: "sine.out"
+                    })
+                    .to(ctaButton, {
+                        duration: 0.8,
+                        scale: 1,
+                        ease: "elastic.out(1, 0.3)",
+                        delay: 0.1
+                    });
+                });
+            }
+            
+            setupReducedMotion() {
+                // Set all elements to final state with ultra-smooth fallbacks
+                gsap.set([
+                    '.header', 
+                    '.hero-badge', 
+                    '.hero-title-char',
+                    '.hero-subtitle', 
+                    '.hero-description', 
+                    '.cta-primary', 
+                    '.cta-secondary', 
+                    '.trust-metric',
+                    '.section-title',
+                    '.section-subtitle',
+                    '.feature-card'
+                ], {
+                    opacity: 1,
+                    y: 0,
+                    x: 0,
+                    scale: 1,
+                    rotateX: 0,
+                    clearProps: "all"
+                });
+                
+                // Hide preloader smoothly
+                gsap.to('.preloader', { 
+                    duration: 0.5,
+                    opacity: 0,
+                    display: 'none',
+                    ease: "sine.out"
+                });
+            }
+            
+            initializeQuantumSmoothness() {
+                // Ultra-smooth nav link interactions
+                const navLinks = document.querySelectorAll('.nav-link');
+                
+                navLinks.forEach(link => {
+                    link.addEventListener('mouseenter', () => {
+                        gsap.to(link, {
+                            duration: 0.6,
+                            color: "var(--text-primary)",
+                            ease: "sine.out"
+                        });
+                        
+                        gsap.to(link.querySelector('::before'), {
+                            duration: 0.6,
+                            width: "100%",
+                            ease: "sine.out"
+                        });
+                        
+                        gsap.to(link.querySelector('::after'), {
+                            duration: 0.4,
+                            width: "120px",
+                            height: "120px",
+                            opacity: 0.1,
+                            ease: "sine.out"
+                        });
+                    });
+                    
+                    link.addEventListener('mouseleave', () => {
+                        gsap.to(link, {
+                            duration: 0.6,
+                            color: "var(--text-secondary)",
+                            ease: "sine.out"
+                        });
+                        
+                        gsap.to(link.querySelector('::before'), {
+                            duration: 0.6,
+                            width: "0%",
+                            ease: "sine.out"
+                        });
+                        
+                        gsap.to(link.querySelector('::after'), {
+                            duration: 0.6,
+                            width: "0px",
+                            height: "0px",
+                            opacity: 0,
+                            ease: "sine.out"
+                        });
+                    });
+                });
+                
+                // Ultra-smooth CTA hover
+                const ctaPrimary = document.querySelector('.cta-primary');
+                const ctaArrow = document.querySelector('.cta-arrow');
+                
+                ctaPrimary.addEventListener('mouseenter', () => {
+                    gsap.to(ctaPrimary, {
+                        duration: 0.6,
+                        y: -8,
+                        scale: 1.03,
+                        boxShadow: "var(--shadow-quantum), 0 0 100px var(--accent-glow)",
+                        ease: "sine.out"
+                    });
+                    
+                    gsap.to(ctaArrow, {
+                        duration: 0.6,
+                        x: 8,
+                        rotate: 45,
+                        ease: "sine.out"
+                    });
+                    
+                    gsap.to(ctaPrimary.querySelector('::before'), {
+                        duration: 0.4,
+                        opacity: 0.15,
+                        ease: "sine.out"
+                    });
+                });
+                
+                ctaPrimary.addEventListener('mouseleave', () => {
+                    gsap.to(ctaPrimary, {
+                        duration: 0.8,
+                        y: 0,
+                        scale: 1,
+                        boxShadow: "var(--shadow-quantum)",
+                        ease: "elastic.out(1, 0.3)"
+                    });
+                    
+                    gsap.to(ctaArrow, {
+                        duration: 0.8,
+                        x: 0,
+                        rotate: 0,
+                        ease: "elastic.out(1, 0.3)"
+                    });
+                    
+                    gsap.to(ctaPrimary.querySelector('::before'), {
+                        duration: 0.6,
+                        opacity: 0,
+                        ease: "sine.out"
+                    });
+                });
+            }
+        }
+        
+        // Initialize the Ultra-Smooth Quantum Engine
+        document.addEventListener('DOMContentLoaded', () => {
+            new NovaUltraSmoothEngine();
+        });
+        
+        // Ultra-smooth window resize handling
+        let resizeTimer;
+        window.addEventListener('resize', () => {
+            clearTimeout(resizeTimer);
+            resizeTimer = setTimeout(() => {
+                ScrollTrigger.refresh();
+            }, 150); // Reduced delay for smoother response
+        });
+        
+        // Ultra-smooth performance monitoring
+        if ('performance' in window) {
+            window.addEventListener('load', () => {
+                setTimeout(() => {
+                    const perfData = performance.getEntriesByType('navigation')[0];
+                    console.log(`🌊 Nova Ultra-Smooth loaded in ${Math.round(perfData.loadEventEnd - perfData.loadEventStart)}ms`);
+                    
+                    // Log smoothness metrics
+                    if (performance.memory) {
+                        console.log(`💫 Memory usage: ${Math.round(performance.memory.usedJSHeapSize / 1024 / 1024)}MB`);
+                    }
+                    
+                    // Frame rate monitoring
+                    let frameCount = 0;
+                    let lastTime = performance.now();
+                    
+                    const measureFPS = () => {
+                        frameCount++;
+                        const currentTime = performance.now();
+                        
+                        if (currentTime >= lastTime + 1000) {
+                            console.log(`🚀 Current FPS: ${Math.round((frameCount * 1000) / (currentTime - lastTime))}`);
+                            frameCount = 0;
+                            lastTime = currentTime;
+                        }
+                        
+                        requestAnimationFrame(measureFPS);
+                    };
+                    
+                    requestAnimationFrame(measureFPS);
+                }, 0);
+            });
+        }
+        
+        // Ultra-smooth visibility change handling
+        document.addEventListener('visibilitychange', () => {
+            if (document.hidden) {
+                // Pause heavy animations when tab is hidden
+                gsap.globalTimeline.pause();
+            } else {
+                // Resume when tab becomes visible
+                gsap.globalTimeline.resume();
+            }
+        });
+    </script>
+</body>
+</html>
